@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — ALFALFA</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+
+<body>
+
+<nav class="top-nav">
+  <div class="nav-inner">
+    <div class="site-title">
+      <a href=index.html>ALFALFA Legacy</a>
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="data.html">Data</a>
+      <a href="science.html">Science</a>
+      <a href="education.html">Education</a>
+      <a href="index.html#archive">Archives</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="site-header">
+
+  <div class="hero">
+    <div class="hero-content">
+      <h1>The ALFALFA Legacy</h1>
+    </div>
+  </div>
+</header>
+
+
+<main class="content">
+  <h2>Contact the ALFALFA Legacy Team</h2>
+
+  <section class="citation citation--near-title">
+    <h3>Finding Answers</h3>
+    <p>
+      For general questions regarding the use of ALFALFA data you may find the
+      <a href="https://github.com/ALFALFAsurvey/ALFALFA_Legacy">ALFALFA Legacy GitHub repository</a>
+      helpful, in particular the
+      <a href="https://github.com/ALFALFAsurvey/ALFALFA_Legacy/wiki">Wiki pages</a>, which include
+      descriptions of how data can be accessed via either the NRAO Archive or SciServer, and the
+      <a href="https://github.com/ALFALFAsurvey/ALFALFA_Legacy/tree/main/notebooks">Python tutorial notebooks</a>,
+      which contain worked examples of common use cases. Many more specific questions are also likely
+      to be answered in either
+      <a href="https://scixplorer.org/abs/2018ApJ...861...49H/abstract">Haynes et al. 2018</a>,
+      <a href="https://scixplorer.org/abs/2011AJ....142..170H/abstract">Haynes et al. 2011</a>, or
+      <a href="https://scixplorer.org/abs/2005AJ....130.2598G/abstract">Giovanelli et al. 2005</a>.
+    </p>
+
+    <h3>Contacting the Team</h3>
+    <p>
+      If you cannot find the answer to your specific question or are looking for more information,
+      you can reach out to
+      <span id="contact-email" data-mailbox="alfalfalegacy" data-domain="gmail" data-suffix="com">alfalfalegacy [at] gmail [dot] com</span>,
+      but please note that this address is only moderated in a limited way.
+    </p>
+    <p>
+      You may wish to also reach out to individual ALFALFA team members, who can be identified on
+      relevant publications (see the <a href="science.html">science section</a>).
+    </p>
+  </section>
+</main>
+
+<!-- Bot protection: the full address never appears in the page source. This script
+     turns the "[at] / [dot]" text into a normal email link; without JavaScript,
+     visitors still see the readable "[at] / [dot]" version. -->
+<script>
+  const emailPlaceholder = document.getElementById("contact-email");
+  const { mailbox, domain, suffix } = emailPlaceholder.dataset;
+  const emailAddress = mailbox + "@" + domain + "." + suffix;
+  const emailLink = document.createElement("a");
+  emailLink.href = "mailto:" + emailAddress;
+  emailLink.textContent = emailAddress;
+  emailPlaceholder.replaceChildren(emailLink);
+</script>
+
+<footer>
+  <div class="footer-inner">
+    <nav class="footer-links" aria-label="Footer">
+      <div class="footer-column">
+        <p class="footer-heading">About</p>
+        <ul>
+          <li><a href="about.html">About ALFALFA</a></li>
+          <li><a href="surveydesign.html">Survey Design</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <p class="footer-heading">Using the Data</p>
+        <ul>
+          <li><a href="data.html">Data Products &amp; Documentation</a></li>
+          <li><a href="caveats.html">Caveats</a></li>
+          <li><a href="index.html#citeALFALFA">How to Cite ALFALFA</a></li>
+          <li><a href="https://github.com/ALFALFAsurvey/ALFALFA_Legacy">ALFALFA Legacy GitHub</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <p class="footer-heading">Science &amp; Education</p>
+        <ul>
+          <li><a href="science.html">Key Science Results</a></li>
+          <li><a href="https://scixplorer.org/public-libraries/3ZQifdHSRYeOYc6cm7btRQ">Publications</a></li>
+          <li><a href="education.html">Undergraduate Education</a></li>
+          <li><a href="uat_model.html">UAT Model and Outcomes</a></li>
+          <li><a href="uat_resources.html">Educational Resources</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <p class="footer-heading">Archives</p>
+        <ul>
+          <li><a href="index.html#archive">Archives Overview</a></li>
+          <li><a href="rwebhtml/index.html">Original ALFALFA Website</a></li>
+          <li><a href="aweb/index.html">NAIC-Hosted Website</a></li>
+        </ul>
+      </div>
+    </nav>
+    <div class="footer-credit">
+      <div class="footer-logos">
+        <img src="images/naic_logo.png" alt="National Astronomy and Ionosphere Center seal">
+        <img src="images/Cornell_University_No_White_Background_Logo.svg" alt="Cornell University seal">
+        <img src="images/nsf_logo.png" alt="U.S. National Science Foundation logo">
+      </div>
+      <p>ALFALFA observations were obtained with the Arecibo Observatory. At the time the data were taken, the Arecibo Observatory was part of the National Astronomy and Ionosphere Center (NAIC), operated by Cornell University under a cooperative agreement with the National Science Foundation (NSF). These data products are the work of the entire ALFALFA collaboration who have contributed to the many aspects of the survey over the years. Their research was supported by grants from a variety of agencies, including the NSF and the Brinson Foundation.</p>
+    </div>
+    <p class="footer-copyright">© ALFALFA Survey Legacy • Arecibo Observatory (1963–2020)</p>
+  </div>
+</footer>
+
+</body>
+</html>

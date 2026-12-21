@@ -411,6 +411,15 @@ body {
   border-radius: var(--radius);
 }
 
+/* Contact page: less space between the page title and the box, and inside its top edge */
+.citation--near-title {
+  margin-top: 1.25rem;
+}
+
+.citation--near-title h3:first-child {
+  margin-top: 0;
+}
+
 .citation h2,
 .citation h3 {
   color: var(--forest);
@@ -444,4 +453,75 @@ footer {
   padding: 1.5rem 1.25rem;
   font-size: 0.85rem;
   color: var(--muted);
+}
+
+/* Sorted link columns; they wrap to fewer columns on narrow screens */
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 1.5rem;
+}
+
+.footer-heading {
+  margin: 0 0 0.5rem;
+  font-weight: 700;
+  color: var(--forest);
+}
+
+.footer-links ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 0.35rem;
+}
+
+.footer-links a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* Logo(s) beside the NAIC / Cornell / NSF credit text */
+.footer-credit {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.footer-logos {
+  display: flex;
+  gap: 1rem;
+  flex-shrink: 0;
+}
+
+/* Equal squares; "cover" only trims the blank space at the sides of the NSF file */
+.footer-logos img {
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+}
+
+/* Put the credit text under the logos on narrow screens */
+@media (max-width: 700px) {
+  .footer-credit {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+.footer-credit p {
+  margin: 0;
+}
+
+.footer-copyright {
+  margin: 1.25rem 0 0;
 }
