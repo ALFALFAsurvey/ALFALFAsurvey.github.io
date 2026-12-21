@@ -105,3 +105,7 @@ To run `gdrive_sort.py` you need to enable the Google Drive API and obtain OAuth
    ```
 
 7. On first run, a browser window will open for OAuth authorization. After completing it, a `token.json` file is saved locally for future runs (do not commit this file either).
+
+## Shared nav link and footer — `update_nav_footer.py`
+
+The footer on all base-level pages is generated from the tables at the top of `update_nav_footer.py` (link columns, logos, credit text). To change it, edit those tables rather than the HTML pages, preview with `DRY_RUN = True`, then run with `DRY_RUN = False`.
